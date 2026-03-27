@@ -1,0 +1,42 @@
+/* GameCard.css */
+.card {
+  background-color: #f5f5f5; /* light gray background */
+  border-radius: 12px;       /* rounded corners */
+  padding: 16px;
+  margin: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* subtle shadow */
+  transition: transform 0.2s, box-shadow 0.2s;
+  max-width: 250px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* pop on hover */
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.card p {
+  margin: 4px 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.delete-button {
+  background-color: #e53e3e; /* red */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.delete-button:hover {
+  background-color: #c53030; /* darker red on hover */
+}
